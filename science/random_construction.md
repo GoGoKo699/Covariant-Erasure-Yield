@@ -58,14 +58,14 @@ Define the diagonal mean Gram matrix
 
 In each survivor-charge block this mean is $(m_b/D_0)I_{\ell_b}$.
 
-For completeness, a net argument gives explicit constants. For fixed unit $x\in\mathbb C^\ell$, $\|Zx\|^2$ is a sum of $m$ independent mean-one exponential variables. Exponential moments and Chernoff's bound give, for $0<u\le1$,
+For completeness, a net argument gives explicit constants. For fixed unit $x\in\mathbb C^\ell$, $`\|Zx\|^2`$ is a sum of $m$ independent mean-one exponential variables. Exponential moments and Chernoff's bound give, for $`0\lt u\leq1`$,
 
 ```math
 \Pr\left[\left|\frac{\|Zx\|^2}{m}-1\right|>u\right]
 \le2e^{-mu^2/4}.
 ```
 
-For the upper tail use $u-\log(1+u)\ge u^2/4$; for the lower tail use $-u-\log(1-u)\ge u^2/2$. A $1/4$-net of the complex unit sphere has at most $9^{2\ell}$ points, by the usual disjoint-ball volume argument in real dimension $2\ell$. For Hermitian $A$, choosing a net point within $1/4$ of a norm-attaining vector gives $\|A\|\le2\max_x|x^\dagger Ax|$. Consequently, for $0<\delta<1$,
+For the upper tail use $u-\log(1+u)\ge u^2/4$; for the lower tail use $-u-\log(1-u)\ge u^2/2$. A $1/4$-net of the complex unit sphere has at most $9^{2\ell}$ points, by the usual disjoint-ball volume argument in real dimension $2\ell$. For Hermitian $A$, choosing a net point within $1/4$ of a norm-attaining vector gives $`\|A\|\leq2\max_x|x^\dagger Ax|`$. Consequently, for $0<\delta<1$,
 
 ```math
 \Pr\left[\left\|\frac{Z^\dagger Z}{m}-I\right\|>\delta\right]
@@ -95,7 +95,7 @@ all patterns simultaneously obey
 
 ## Normalization preserves a relative lower bound
 
-Let $s_i$ be the squared norm of the unnormalized word $i$. The trace of its diagonal Gram block is $s_i$, while $\sum_a\binom ka\lambda_{i,a}=1$ by Vandermonde. The same event implies $1-\delta\le s_i\le1+\delta$. If $S=\operatorname{diag}(s_0^{-1/2}I,s_1^{-1/2}I)$, the normalized Gram matrix is $G_E=S\widetilde G_ES$. Since $S$ commutes with $\overline G$,
+Let $s_i$ be the squared norm of the unnormalized word $i$. The trace of its diagonal Gram block is $s_i$, while $\sum_a\binom ka\lambda_{i,a}=1$ by Vandermonde. The same event implies $1-\delta\le s_i\le1+\delta$. If $S=\mathrm{diag}(s_0^{-1/2}I,s_1^{-1/2}I)$, the normalized Gram matrix is $G_E=S\widetilde G_ES$. Since $S$ commutes with $\overline G$,
 
 ```math
 G_E\succeq c_{n,k}\overline G,
@@ -116,7 +116,7 @@ X_E=c_{n,k}\bigoplus_{a=0}^k
 Then $I_2\otimes X_E\preceq c_{n,k}\overline G\preceq G_E$. Proposition 1 constructs a decoder with **exact** success probability
 
 ```math
-p_E=\operatorname{Tr}X_E
+p_E=\mathrm{Tr}X_E
 =c_{n,k}\sum_a\min\{P_w(a),P_{w+1}(a)\}
 =c_{n,k}\bigl(1-d_{n,k}(w)\bigr).
 ```

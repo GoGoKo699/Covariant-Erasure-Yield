@@ -94,7 +94,7 @@ The logical basis inputs still have the same erased charge distributions and the
 For any positive $X$,
 
 ```math
-\langle v|(I_2\otimes X)|v\rangle=\frac12\operatorname{Tr}X.
+\langle v|(I_2\otimes X)|v\rangle=\frac12\mathrm{Tr}X.
 ```
 
 The inequality $I_2\otimes X\preceq G$ forces this quantity to vanish. Positivity then implies $X=0$, so the exact accepted probability is zero. Permutation symmetry gives the same conclusion for the other single erasures.
@@ -106,3 +106,5 @@ The missing ingredient is not better classical charge overlap. It is the ability
 Run `python verification/check_learning.py` from the repository root after installing the existing numerical requirements. It reconstructs all three physical erasure channels and their accepted Kraus maps, checks the Choi matrices, Gram spectra, contractivity, and charge intertwining, and tests the equal-phase kernel obstruction. It also checks the milestone count, phase allocation, required fields, and forward dependency order.
 
 The displayed identities provide the analytic calculation. Floating-point tests check their implementation and do not independently certify the asymptotic theorem.
+
+For a second Gram exercise, use the [eight-qubit singlet example](../science/singlet-erasure.md). Find the accepted map for a logical qutrit in the two three-loss Schur sectors, then compare the result with the ordinary Haar encoder.

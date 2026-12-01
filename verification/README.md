@@ -21,11 +21,15 @@ python verification/run_all.py --output /tmp/covariant-erasure-yield-results.jso
 
 `results.json` is a recorded run, not evidence that the current checkout has just been executed. GitHub Actions runs all three scripts on pull requests and main. Thread limits reduce avoidable overhead for these small dense matrices. The structural script uses only Python's standard library.
 
+## Eight-qubit singlet comparison
+
+Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python verification/verify_eight_qubits.py` from the repository root. The script tests one common encoder per ensemble over all 56 three-erasure flags. It computes the singlet optimum from the spin-3/2 block, brackets the aligned Haar optima with primal and dual feasible matrices, and checks the accepted singlet channel by multiplying the recovery and loss Kraus operators. See the [scientific comparison](../science/singlet-erasure.md) for the rank argument and the ensemble mean.
+
 ## What is checked
 
-**Exact combinatorics.** Rational arithmetic verifies normalization and the adjacent-hypergeometric total-variation identity for every $2\le n\le29$, every $1\le k\le n$, and every $0\le w<n$: 8,554 cases. Integer arithmetic checks the uniform row-to-column surplus for 5,950 charge blocks through odd $n=61$, together with the conserving-garbage embedding dimensions. The finite $n=11,k=3$ offset example is also checked exactly.
+**Exact combinatorics.** Rational arithmetic verifies normalization and the adjacent-hypergeometric total-variation identity for every $2\le n\le29$, every $1\le k\le n$, and every $`0\leq w\lt n`$: 8,554 cases. Integer arithmetic checks the uniform row-to-column surplus for 5,950 charge blocks through odd $n=61$, together with the conserving-garbage embedding dimensions. The finite $n=11,k=3$ offset example is also checked exactly.
 
-**Complete finite channels.** For one seeded random code at each $(n,k)=(7,1),(9,2),(11,3)$, the main script checks every erased subset: 7, 36, and 165 patterns respectively, 208 in total. It builds the physical erasure Kraus matrices and the accepted recovery Kraus matrices, then compares their composite Choi matrix to $p|I\rangle\!\rangle\langle\!\langle I|$. It also checks isometric encoding, the inverse-filter identity, contractivity, charge intertwining, and the environmental trace-distance converse.
+**Complete finite channels.** For one seeded random code at each $(n,k)=(7,1),(9,2),(11,3)$, the main script checks every erased subset: 7, 36, and 165 patterns respectively, 208 in total. It builds the physical erasure Kraus matrices and the accepted recovery Kraus matrices, then compares their composite Choi matrix to $`p|I\rangle\!\rangle\langle\!\langle I|`$. It also checks isometric encoding, the inverse-filter identity, contractivity, charge intertwining, and the environmental trace-distance converse.
 
 These finite decoders use the observed minimum eigenvalue of the relative Gram matrix, with a small numerical safety margin. They are feasible constructions, not semidefinite-program optima. The conservative all-size concentration bound is not expected to be informative at these small block lengths.
 

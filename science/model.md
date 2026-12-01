@@ -23,16 +23,16 @@ This optimization concerns **isometric encoders**, not all covariant completely 
 
 ## Erasure and accepted recovery
 
-For a known erased subset $E\subseteq\{1,\ldots,n\}$ of size $k$, let $B=E^c$ and
+For a known erased subset $`E\subseteq\{1,\ldots,n\}`$ of size $k$, let $B=E^c$ and
 
 ```math
-\mathcal N_E(\rho)=\operatorname{Tr}_E(V\rho V^\dagger).
+\mathcal N_E(\rho)=\mathrm{Tr}_E(V\rho V^\dagger).
 ```
 
 A successful recovery $\mathcal R_E:\mathcal B(B)\to\mathcal B(L)$ is completely positive and trace-nonincreasing. Exact conclusive recovery with probability $p_E$ means the equality of linear maps
 
 ```math
-\mathcal R_E\circ\mathcal N_E=p_E\,\operatorname{id}_L.
+\mathcal R_E\circ\mathcal N_E=p_E\,\mathrm{id}_L.
 ```
 
 Thus $p_E$ is independent of the logical input, and success preserves entanglement with an arbitrary inaccessible reference. A failure operation completes the instrument and supplies an orthogonal classical flag. There is no preservation promise on failure.

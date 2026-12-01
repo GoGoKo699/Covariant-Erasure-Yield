@@ -14,6 +14,10 @@ f^*_{n,k}=\sqrt{\frac{2\alpha}{\pi(1-\alpha)n}}+o(n^{-1/2}).
 
 The optimization includes all charge offsets and all covariant **isometric** encoders. A single encoding attains the law simultaneously for every erased subset of size $k$. Both its encoder and its heralded decoder admit number-conserving implementations without an asymmetric reference. Their circuit complexity and locality are not optimized.
 
+## Sister result
+
+The [eight-qubit singlet example](science/singlet-erasure.md) uses the same accepted-channel criterion for a logical qutrit with trivial symmetry action. In [Reference-Free-Erasure-Coding](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding), the resulting singlet construction attains the ordinary flagged-erasure capacity and Gaussian dispersion under independent erasures with a bounded achievable backoff.
+
 ## What establishes the result
 
 | Result | Meaning | Proof |

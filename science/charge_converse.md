@@ -8,7 +8,7 @@ Let $p_{i,E}(a)$ be the probability of measuring charge $a$ in the erased subsys
 
 ```math
 1-p_E\ge\frac12\|\rho_E^0-\rho_E^1\|_1
-\ge\operatorname{TV}(p_{0,E},p_{1,E}).
+\ge\mathrm{TV}(p_{0,E},p_{1,E}).
 ```
 
 Average over all $k$-subsets. For every computational string of weight $w+i$, the number of selected occupied sites is hypergeometric. The charge measurement is diagonal, so coherences of the codeword do not change this average. Therefore
@@ -23,7 +23,7 @@ Convexity of total variation gives
 ```math
 \max_{|E|=k}(1-p_E)
 \ge\mathbb E_E(1-p_E)
-\ge\mathbb E_E\operatorname{TV}(p_{0,E},p_{1,E})
+\ge\mathbb E_E\mathrm{TV}(p_{0,E},p_{1,E})
 \ge d_{n,k}(w).
 ```
 

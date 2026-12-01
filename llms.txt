@@ -10,6 +10,7 @@ Canonical reading routes:
 - science/asymptotic_optimum.md: interior Stirling constant, boundary-offset exclusion, optimization over all offsets, even-length construction and fewer erasures.
 - science/conserving_implementation.md: number-conserving encoder, output garbage embedding, accepted filter and neutral-flag completion.
 - science/interpretation.md: physical meaning, half-erasure obstruction, rate and implementation limits.
+- science/singlet-erasure.md: exact three-loss qutrit yield in the eight-qubit singlet, ordinary and frame-averaged Haar comparisons, and the companion Gaussian coding theorem.
 - references/RELATED_WORK.md and references/references.bib: closest primary sources and distinct operational contributions.
 - verification/README.md: fresh reproduction commands and boundaries of finite evidence.
 

@@ -46,7 +46,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** What does an exact answer with a possible failure mean physically?
 
-**Understanding target.** Distinguish a trace-preserving channel from a trace-nonincreasing accepted operation. Interpret the equality $\mathcal R_E\mathcal N_E=p_E\operatorname{id}$ as an input-independent success probability and an exact conditional output. Include a complementary failure operation and a classical flag.
+**Understanding target.** Distinguish a trace-preserving channel from a trace-nonincreasing accepted operation. Interpret the equality $`\mathcal R_E\mathcal N_E=p_E\mathrm{id}`$ as an input-independent success probability and an exact conditional output. Include a complementary failure operation and a classical flag.
 
 **Dependencies and story role.** M02, M03. This fixes the operational objective before optimizing it.
 
@@ -58,7 +58,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** How can one matrix encode the action on every logical input?
 
-**Understanding target.** Relate a completely positive map to its Choi matrix and its Kraus vectors. Fix the unnormalized convention in which the identity channel has Choi matrix $|I\rangle\!\rangle\langle\!\langle I|$ and trace two. Explain why an accepted identity channel has rank one.
+**Understanding target.** Relate a completely positive map to its Choi matrix and its Kraus vectors. Fix the unnormalized convention in which the identity channel has Choi matrix $`|I\rangle\!\rangle\langle\!\langle I|`$ and trace two. Explain why an accepted identity channel has rank one.
 
 **Dependencies and story role.** M02, M03, M04. This turns exactness into a usable algebraic constraint.
 
@@ -70,7 +70,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Which matrix condition permits a physical inverse filter?
 
-**Understanding target.** Interpret a synthesis matrix as a list of survivor vectors and its Gram matrix as all their overlaps. Read $A\preceq B$ as a quadratic-form inequality. Connect a contraction to a valid accepted operation, and distinguish an inverse on the support from an inverse on the entire space.
+**Understanding target.** Interpret a synthesis matrix as a list of survivor vectors and its Gram matrix as all their overlaps. Read $`A\preceq B`$ as a quadratic-form inequality. Connect a contraction to a valid accepted operation, and distinguish an inverse on the support from an inverse on the entire space.
 
 **Dependencies and story role.** M03, M05. This introduces the geometric objects used for both feasibility and construction.
 
@@ -82,7 +82,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** What freedom remains when the total excitation number is fixed?
 
-**Understanding target.** Count the charge-$w$ computational basis states as $\binom nw$ and recognize their span as an eigenspace of the physical number operator. Distinguish an arbitrary superposition inside that space from the single equal-amplitude permutation-symmetric vector.
+**Understanding target.** Count the charge-$`w`$ computational basis states as $`\binom nw`$ and recognize their span as an eigenspace of the physical number operator. Distinguish an arbitrary superposition inside that space from the single equal-amplitude permutation-symmetric vector.
 
 **Dependencies and story role.** M01, M02. This adds the physical symmetry to the channel description.
 
@@ -94,7 +94,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** How does the same phase rotation on every carrier act as a logical rotation?
 
-**Understanding target.** Explain why codewords of charges $w$ and $w+1$ intertwine the physical and logical rotations, up to an irrelevant common phase. Keep the physical charge spacing fixed and include every allowed integer offset in the optimization.
+**Understanding target.** Explain why codewords of charges $`w`$ and $`w+1`$ intertwine the physical and logical rotations, up to an irrelevant common phase. Keep the physical charge spacing fixed and include every allowed integer offset in the optimization.
 
 **Dependencies and story role.** M03, M07. The symmetry becomes an exact input/output relation rather than a qualitative label.
 
@@ -118,7 +118,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Why does a hypergeometric distribution appear for an arbitrary codeword?
 
-**Understanding target.** Count occupied sites in a uniformly selected erased subset of a fixed-weight string. Derive the normalization and meaning of $P_w(a)$. Understand why averaging the subset removes dependence on the particular string, while a fixed subset of an arbitrary code need not have that distribution.
+**Understanding target.** Count occupied sites in a uniformly selected erased subset of a fixed-weight string. Derive the normalization and meaning of $`P_w(a)`$. Understand why averaging the subset removes dependence on the particular string, while a fixed subset of an arbitrary code need not have that distribution.
 
 **Dependencies and story role.** M07, M09. This connects the symmetry to an explicit classical obstruction.
 
@@ -142,11 +142,11 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Which experiment, resources, and error convention does the theorem optimize?
 
-**Understanding target.** Assemble one logical qubit, a covariant isometry into $n$ ordinary number qubits, a known erased subset, and an exact accepted identity channel with unrestricted joint decoding. Explain the infimum over offsets, encoders, and decoders, followed by the maximum failure over erased subsets of the specified size.
+**Understanding target.** Assemble one logical qubit, a covariant isometry into $`n`$ ordinary number qubits, a known erased subset, and an exact accepted identity channel with unrestricted joint decoding. Explain the infimum over offsets, encoders, and decoders, followed by the maximum failure over erased subsets of the specified size.
 
 **Dependencies and story role.** M04, M08, M09, M10, M11. This integrates the background into one operational question.
 
-**Conceptual connection.** The fixed-fraction large-$n$ limit differs from finite-size optimality, coding capacity, mixed-encoder optimization, and efficient circuit synthesis.
+**Conceptual connection.** The fixed-fraction large-$`n`$ limit differs from finite-size optimality, coding capacity, mixed-encoder optimization, and efficient circuit synthesis.
 
 **Source pointers.** [Model and main theorem](../science/model.md); [bridge experiment](WATROUS_BRIDGE.md#the-complete-experiment); Watrous §§2.2.1–2.2.2 for the channel language.
 
@@ -156,7 +156,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** What must every accepted recovery Kraus operator do to every loss Kraus operator?
 
-**Understanding target.** Apply rank-one Choi support to derive $K_aA_e=c_{ae}I_2$. Stack the recovery Kraus operators into a contraction and collect the scalar coefficients into a matrix. Interpret the coefficient indices without granting access to the erased subsystem.
+**Understanding target.** Apply rank-one Choi support to derive $`K_aA_e=c_{ae}I_2`$. Stack the recovery Kraus operators into a contraction and collect the scalar coefficients into a matrix. Interpret the coefficient indices without granting access to the erased subsystem.
 
 **Dependencies and story role.** M03, M05, M06, M12. This is the local algebraic entry into the recovery theorem.
 
@@ -168,7 +168,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Does a Gram inequality describe a physical instrument or only a formal bound?
 
-**Understanding target.** Connect $I_2\otimes X\preceq T^\dagger T$ to the contraction $D=(I_2\otimes\sqrt X)T^+$. Explain the kernel condition, the exact composite channel, success probability $\operatorname{Tr}X$, and the positive failure effect completing the operation.
+**Understanding target.** Connect $`I_2\otimes X\preceq T^\dagger T`$ to the contraction $`D=(I_2\otimes\sqrt X)T^+`$. Explain the kernel condition, the exact composite channel, success probability $`\mathrm{Tr}X`$, and the positive failure effect completing the operation.
 
 **Dependencies and story role.** M04, M06, M13. This turns necessity into a complete construction, including singular matrices.
 
@@ -180,7 +180,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Can exact accepted recovery and the importance of coherence be seen in a small matrix?
 
-**Understanding target.** Follow the explicit charge-one/charge-two code in the worked example. Verify its Gram spectrum and accepted success $2/3$ for each single erasure. Contrast it with the equal-phase pair, whose erased basis-state statistics are the same but whose exact accepted probability is zero.
+**Understanding target.** Follow the explicit charge-one/charge-two code in the worked example. Verify its Gram spectrum and accepted success $`2/3`$ for each single erasure. Contrast it with the equal-phase pair, whose erased basis-state statistics are the same but whose exact accepted probability is zero.
 
 **Dependencies and story role.** M07, M08, M14. This makes the recovery condition concrete before the asymptotic argument.
 
@@ -188,11 +188,13 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Source pointers.** [Worked example](WORKED_EXAMPLE.md); [exact recovery](../science/exact_recovery.md); Watrous §§2.2.2 and 1.1.3.
 
+**Singlet exercise.** Extend the Gram criterion to a logical qutrit. Derive the kernel obstruction in the spin-½ block and the optimal scalar filter in the spin-3/2 block, then interpret the aligned Haar comparison. [Eight-qubit singlet example](../science/singlet-erasure.md)
+
 ### M16 The accepted environmental component
 
 **Central question.** Why must the failure probability cover the environmental distinguishability?
 
-**Understanding target.** Identify $X^{\mathsf T}$ as a common positive substate of the two erased states. Subtract it, use the positive residual traces, and derive $1-p_E\ge\tfrac12\|\rho_E^0-\rho_E^1\|_1$. Retain the transpose convention and the direction of the inequality.
+**Understanding target.** Identify $`X^{\mathsf T}`$ as a common positive substate of the two erased states. Subtract it, use the positive residual traces, and derive $`1-p_E\geq\tfrac12\|\rho_E^0-\rho_E^1\|_1`$. Retain the transpose convention and the direction of the inequality.
 
 **Dependencies and story role.** M09, M13, M14. This extracts the converse from the same recovery condition.
 
@@ -216,7 +218,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** How can the distance between two distributions be reduced to a single peak probability?
 
-**Understanding target.** Couple a uniform weight-$w$ string to weight $w+1$ by adding one occupied site. Relate the cumulative-distribution difference to the chance of adding an erased excitation. Use the single likelihood-ratio crossing to identify total variation with the largest cumulative difference and hence a hypergeometric mode.
+**Understanding target.** Couple a uniform weight-$`w`$ string to weight $`w+1`$ by adding one occupied site. Relate the cumulative-distribution difference to the chance of adding an erased excitation. Use the single likelihood-ratio crossing to identify total variation with the largest cumulative difference and hence a hypergeometric mode.
 
 **Dependencies and story role.** M10, M17. This gives an exact finite formula suited to asymptotics and verification.
 
@@ -228,7 +230,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Why can central sectors be asymptotically optimal without minimizing every finite bound?
 
-**Understanding target.** Compare the exact $n=11,k=3$ modal distances at offsets five and three. Distinguish optimizing a converse from finding an attaining finite code. Recognize that discrete modes can change finite coefficients without changing the leading large-block conclusion.
+**Understanding target.** Compare the exact $`n=11,k=3`$ modal distances at offsets five and three. Distinguish optimizing a converse from finding an attaining finite code. Recognize that discrete modes can change finite coefficients without changing the leading large-block conclusion.
 
 **Dependencies and story role.** M12, M18. This prevents a stronger finite claim from entering the main result implicitly.
 
@@ -240,7 +242,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Why does no noncentral or edge filling improve the leading converse?
 
-**Understanding target.** Use Stirling's formula at the hypergeometric mode for interior filling and identify the factor $\beta(1-\beta)$. Separately exclude filling fractions approaching zero or one by a variance bound on the peak mass. Combine subsequences to cover every possible offset sequence.
+**Understanding target.** Use Stirling's formula at the hypergeometric mode for interior filling and identify the factor $`\beta(1-\beta)`$. Separately exclude filling fractions approaching zero or one by a variance bound on the peak mass. Combine subsequences to cover every possible offset sequence.
 
 **Dependencies and story role.** M18, M19. This closes the universal asymptotic optimization rather than only analyzing the proposed construction.
 
@@ -252,7 +254,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Which rectangular matrices contain all the loss-channel coherences?
 
-**Understanding target.** Group the synthesis columns by survivor charge $b=w+i-a$. Count the rows as $\binom{n-k}{b}$ and combine the columns from both logical values using Pascal's identity. Keep the logical off-diagonal Gram entries within each shared block.
+**Understanding target.** Group the synthesis columns by survivor charge $`b=w+i-a`$. Count the rows as $`\binom{n-k}{b}`$ and combine the columns from both logical values using Pascal's identity. Keep the logical off-diagonal Gram entries within each shared block.
 
 **Dependencies and story role.** M06, M07, M11, M14. This begins the matching construction at the level of one block.
 
@@ -288,7 +290,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Does turning Gaussian vectors into unit vectors destroy the relative matrix bound?
 
-**Understanding target.** Use diagonal-block traces to bound each sampled norm, apply the corresponding block-diagonal rescaling, and obtain the factor $(1-\delta)/(1+\delta)$. Explain why this rescaling commutes with the mean Gram matrix.
+**Understanding target.** Use diagonal-block traces to bound each sampled norm, apply the corresponding block-diagonal rescaling, and obtain the factor $`(1-\delta)/(1+\delta)`$. Explain why this rescaling commutes with the mean Gram matrix.
 
 **Dependencies and story role.** M11, M21, M23. This converts an estimate for unnormalized arrays into a statement about actual encoding isometries.
 
@@ -300,7 +302,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Where do the charge converse and the conclusive decoder meet?
 
-**Understanding target.** Choose each diagonal entry of $X$ as the smaller of the two mean-sector weights times the normalization factor. Verify the full Gram inequality and sum the entries to obtain $p=c(1-d)$. Distinguish the exact accepted-channel equality from the asymptotic estimate on its probability.
+**Understanding target.** Choose each diagonal entry of $`X`$ as the smaller of the two mean-sector weights times the normalization factor. Verify the full Gram inequality and sum the entries to obtain $`p=c(1-d)`$. Distinguish the exact accepted-channel equality from the asymptotic estimate on its probability.
 
 **Dependencies and story role.** M14, M18, M20, M24. This joins the inverse filter, charge overlap, and concentration estimate into matching leading bounds.
 
