@@ -58,14 +58,14 @@ Define the diagonal mean Gram matrix
 
 In each survivor-charge block this mean is $(m_b/D_0)I_{\ell_b}$.
 
-For completeness, a net argument gives explicit constants. For fixed unit $x\in\mathbb C^\ell$, $\|Zx\|^2$ is a sum of $m$ independent mean-one exponential variables. Exponential moments and Chernoff's bound give, for $0<u\le1$,
+For completeness, a net argument gives explicit constants. For fixed unit $x\in\mathbb C^\ell$, $`\|Zx\|^2`$ is a sum of $m$ independent mean-one exponential variables. Exponential moments and Chernoff's bound give, for $`0\lt u\leq1`$,
 
 ```math
 \Pr\left[\left|\frac{\|Zx\|^2}{m}-1\right|>u\right]
 \le2e^{-mu^2/4}.
 ```
 
-For the upper tail use $u-\log(1+u)\ge u^2/4$; for the lower tail use $-u-\log(1-u)\ge u^2/2$. A $1/4$-net of the complex unit sphere has at most $9^{2\ell}$ points, by the usual disjoint-ball volume argument in real dimension $2\ell$. For Hermitian $A$, choosing a net point within $1/4$ of a norm-attaining vector gives $\|A\|\le2\max_x|x^\dagger Ax|$. Consequently, for $0<\delta<1$,
+For the upper tail use $u-\log(1+u)\ge u^2/4$; for the lower tail use $-u-\log(1-u)\ge u^2/2$. A $1/4$-net of the complex unit sphere has at most $9^{2\ell}$ points, by the usual disjoint-ball volume argument in real dimension $2\ell$. For Hermitian $A$, choosing a net point within $1/4$ of a norm-attaining vector gives $`\|A\|\leq2\max_x|x^\dagger Ax|`$. Consequently, for $0<\delta<1$,
 
 ```math
 \Pr\left[\left\|\frac{Z^\dagger Z}{m}-I\right\|>\delta\right]

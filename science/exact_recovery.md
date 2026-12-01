@@ -4,7 +4,7 @@ This page gives a fixed-isometric-encoder form of the established generalized Kn
 
 ## Synthesis matrix
 
-Fix an erasure pattern and an orthonormal basis $\{|e\rangle\}$ of the erased space. Expand
+Fix an erasure pattern and an orthonormal basis $`\{|e\rangle\}`$ of the erased space. Expand
 
 ```math
 |\psi_i\rangle=\sum_e |b_{i,e}\rangle_B\otimes|e\rangle_E,
@@ -28,7 +28,7 @@ The feasible set is compact: its diagonal blocks imply $X\preceq G_{00}$ and $\m
 
 ### Necessity
 
-Let $K_a$ be the accepted recovery Kraus matrices. The composite channel has Kraus matrices $K_a A_e$. Since its Choi matrix equals $p_E|I\rangle\!\rangle\langle\!\langle I|$ and has rank one, every Kraus matrix belongs to that one-dimensional span:
+Let $K_a$ be the accepted recovery Kraus matrices. The composite channel has Kraus matrices $K_a A_e$. Since its Choi matrix equals $`p_E|I\rangle\!\rangle\langle\!\langle I|`$ and has rank one, every Kraus matrix belongs to that one-dimensional span:
 
 ```math
 K_a A_e=c_{ae}I_2.

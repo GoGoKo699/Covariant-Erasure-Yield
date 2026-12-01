@@ -23,7 +23,7 @@ This optimization concerns **isometric encoders**, not all covariant completely 
 
 ## Erasure and accepted recovery
 
-For a known erased subset $E\subseteq\{1,\ldots,n\}$ of size $k$, let $B=E^c$ and
+For a known erased subset $`E\subseteq\{1,\ldots,n\}`$ of size $k$, let $B=E^c$ and
 
 ```math
 \mathcal N_E(\rho)=\mathrm{Tr}_E(V\rho V^\dagger).
