@@ -39,12 +39,12 @@ We use the **unnormalized** Choi convention
 ```math
 J(\Phi)=\sum_{i,j=0}^1\Phi(|i\rangle\langle j|)\otimes|i\rangle\langle j|,
 \qquad
-J(\operatorname{id}_2)=|I\rangle\!\rangle\langle\!\langle I|,
+J(\mathrm{id}_2)=|I\rangle\!\rangle\langle\!\langle I|,
 \qquad
 |I\rangle\!\rangle=|00\rangle+|11\rangle.
 ```
 
-Thus $\operatorname{Tr}J(\operatorname{id}_2)=2$. Dividing by two gives a normalized reference-input state, but changing that normalization in a success calculation would introduce an erroneous factor of two. A superscript $\mathsf T$ means matrix transposition in the specified basis; it is not a physical transpose operation.
+Thus $\mathrm{Tr}J(\mathrm{id}_2)=2$. Dividing by two gives a normalized reference-input state, but changing that normalization in a success calculation would introduce an erroneous factor of two. A superscript $\mathsf T$ means matrix transposition in the specified basis; it is not a physical transpose operation.
 
 Quantum trace distance and classical total variation both contain a factor of one half. The symbol $A\preceq B$ means that every quadratic form of $B-A$ is nonnegative. It is stronger than an upper bound on a single norm or on selected diagonal entries.
 
@@ -53,13 +53,13 @@ Quantum trace distance and classical total variation both contain a factor of on
 An isometry $V:L\to(\mathbb C^2)^{\otimes n}$ maps the logical basis to orthogonal codewords $|\psi_0\rangle$ and $|\psi_1\rangle$. A known subset $E$ of size $k$ is erased. The receiver obtains
 
 ```math
-\mathcal N_E(\rho)=\operatorname{Tr}_E(V\rho V^\dagger).
+\mathcal N_E(\rho)=\mathrm{Tr}_E(V\rho V^\dagger).
 ```
 
 A success operation $\mathcal R_E$ must satisfy
 
 ```math
-\mathcal R_E\circ\mathcal N_E=p_E\operatorname{id}_L.
+\mathcal R_E\circ\mathcal N_E=p_E\mathrm{id}_L.
 ```
 
 This is a linear-map equality on all operators, including off-diagonal ones. Applying it together with an identity map on an external reference proves exact preservation of entanglement on success. The scalar $p_E$ is independent of the unknown input. Conditioning on success divides the output by $p_E$; it does not change the fact that the unconditional instrument sometimes fails.
@@ -101,10 +101,10 @@ Stacking the recovery matrices into a contraction gives the necessary condition
 ```math
 I_2\otimes X\preceq G,
 \qquad X\succeq0,
-\qquad p_E=\operatorname{Tr}X.
+\qquad p_E=\mathrm{Tr}X.
 ```
 
-Conversely, set $H=I_2\otimes\sqrt X$ and $D=HT^+$. Positive order ensures that $H$ vanishes on the kernel of $T$, that $DT=H$, and that $D^\dagger D\preceq I_B$. Taking the second output factor as discarded garbage produces an accepted channel with probability $\operatorname{Tr}X$. A failure branch completes the contraction. The [canonical proof](../science/exact_recovery.md) includes the support argument for singular matrices.
+Conversely, set $H=I_2\otimes\sqrt X$ and $D=HT^+$. Positive order ensures that $H$ vanishes on the kernel of $T$, that $DT=H$, and that $D^\dagger D\preceq I_B$. Taking the second output factor as discarded garbage produces an accepted channel with probability $\mathrm{Tr}X$. A failure branch completes the contraction. The [canonical proof](../science/exact_recovery.md) includes the support argument for singular matrices.
 
 This is a useful form of the established probabilistic-correction framework, not a newly invented recovery principle. Its crucial feature for this project is that the **full** Gram matrix must dominate $I_2\otimes X$. Logical off-diagonal blocks cannot be omitted. The [three-qubit example](WORKED_EXAMPLE.md) shows both a feasible exact filter and a case where identical charge statistics do not suffice.
 
@@ -124,7 +124,7 @@ P_w(a)=\frac{\binom ka\binom{n-k}{w-a}}{\binom nw}.
 
 The numerator counts strings with $a$ occupied erased positions and $w-a$ occupied surviving positions. Coherences do not enter a diagonal charge measurement. Averaging the subset gives the same law for every vector in that charge sector; a particular subset of an arbitrary vector need not have that law.
 
-Convexity then implies a worst-pattern failure of at least $d_{n,k}(w)=\operatorname{TV}(P_w,P_{w+1})$. Adding one uniformly chosen unoccupied site couples the two laws. Their likelihood ratio crosses one once, and the largest cumulative difference gives
+Convexity then implies a worst-pattern failure of at least $d_{n,k}(w)=\mathrm{TV}(P_w,P_{w+1})$. Adding one uniformly chosen unoccupied site couples the two laws. Their likelihood ratio crosses one once, and the largest cumulative difference gives
 
 ```math
 d_{n,k}(w)=\frac{k}{n}\max_a
@@ -202,3 +202,7 @@ The [conserving implementation](../science/conserving_implementation.md) assigns
 Exact quality on acceptance is not a statement of high code rate, an efficient circuit, a favorable conditional output after failure, or uniform performance arbitrarily close to half erasure. Nor can an approximate-decoupling result alone establish exact yield: the depolarizing counterexample in [Exact recovery](../science/exact_recovery.md#why-approximate-correction-is-not-enough) has zero exact accepted probability for every positive noise strength.
 
 For a compact physical realization of these distinctions, read the [worked example](WORKED_EXAMPLE.md). For provenance and evidence boundaries, use [Related work](../references/RELATED_WORK.md) and [Verification](../verification/README.md). The book supplies the selected foundations; those research sources remain necessary attribution, not additional assigned educational anchors.
+
+## Exact recovery in a singlet code
+
+In the [eight-qubit example](../science/singlet-erasure.md), start from the rank-one accepted Choi matrix in §2.2.2 and repeat the Gram argument with three logical columns per erased basis state. Schur decomposition puts the two spin sectors in orthogonal blocks. Check why a one-dimensional kernel can exclude an entire erased multiplicity, then implement the scalar inverse filter in the surviving sector. Compare with the full-rank Gram matrix of the ordinary Haar benchmark. The [companion theorem](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/main/science/exact-heralded-erasure.md) shows how weighting these blocks before averaging over erasure counts gives a bounded backoff.

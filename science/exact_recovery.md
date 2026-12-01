@@ -21,10 +21,10 @@ The columns of $T:L\otimes E\to B$ need not be independent. The channel has Krau
 
 ```math
 p_E^{\max}=\max_{X\succeq0}
-\left\{\operatorname{Tr}X:\ I_2\otimes X\preceq G\right\}.
+\left\{\mathrm{Tr}X:\ I_2\otimes X\preceq G\right\}.
 ```
 
-The feasible set is compact: its diagonal blocks imply $X\preceq G_{00}$ and $\operatorname{Tr}X\le1$. Thus the maximum is attained.
+The feasible set is compact: its diagonal blocks imply $X\preceq G_{00}$ and $\mathrm{Tr}X\le1$. Thus the maximum is attained.
 
 ### Necessity
 
@@ -52,10 +52,10 @@ Let $X$ be feasible, set $H=I_2\otimes\sqrt X$, and use the Moore–Penrose inve
 D=HT^+=HG^+T^\dagger.
 ```
 
-From $H^\dagger H\preceq G$ follows $\ker G\subseteq\ker H$, hence $DT=H$. To check contractivity, write the polar decomposition $T=U\sqrt G$. On $\operatorname{supp}G$,
+From $H^\dagger H\preceq G$ follows $\ker G\subseteq\ker H$, hence $DT=H$. To check contractivity, write the polar decomposition $T=U\sqrt G$. On $\mathrm{supp}G$,
 
 ```math
-G^{+1/2}H^\dagger HG^{+1/2}\preceq\Pi_{\operatorname{supp}G}.
+G^{+1/2}H^\dagger HG^{+1/2}\preceq\Pi_{\mathrm{supp}G}.
 ```
 
 Consequently $D^\dagger D\preceq I_B$. Taking the second output factor of $D$ as discarded garbage gives recovery Kraus matrices $K_a=(I_L\otimes\langle a|)D$, and
@@ -64,7 +64,7 @@ Consequently $D^\dagger D\preceq I_B$. Taking the second output factor of $D$ as
 K_aA_e=(\sqrt X)_{ae}I_2,
 \qquad
 \sum_{a,e}K_aA_e\rho A_e^\dagger K_a^\dagger
-=(\operatorname{Tr}X)\rho.
+=(\mathrm{Tr}X)\rho.
 ```
 
 A complementary failure operation with effect $I_B-D^\dagger D$ completes the instrument. No postulated inverse of a singular channel or access to the erased subsystem is used. For the full-rank random construction, $G^+$ is simply $G^{-1}$.
@@ -81,8 +81,8 @@ where transposition is in the chosen erased basis. A feasible $X$ therefore give
 
 ```math
 \frac12\|\rho_E^0-\rho_E^1\|_1
-\le\frac12\bigl(\operatorname{Tr}(\rho_E^0-X^{\mathsf T})
-+\operatorname{Tr}(\rho_E^1-X^{\mathsf T})\bigr)
+\le\frac12\bigl(\mathrm{Tr}(\rho_E^0-X^{\mathsf T})
++\mathrm{Tr}(\rho_E^1-X^{\mathsf T})\bigr)
 =1-p_E.
 ```
 

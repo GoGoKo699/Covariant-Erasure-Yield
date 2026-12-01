@@ -22,7 +22,7 @@ J. Sheng, *Diffusive Speed Limits for U(1)-Covariant Quantum Error Correction*, 
 
 Section II defines complementary Choi-state decoupling distance. The static charge-Haar analysis, including the simultaneous worst-pattern result, already treats adjacent central sectors and extensive erasure. It obtains the inverse-square-root scale and exponentially small corrections to the charge-count benchmark. Those results and the underlying random ensemble are not claimed here as new.
 
-The present task instead requires an accepted linear channel exactly equal to $p\operatorname{id}$. The [all-sector construction](../science/random_construction.md) proves a relative positive-semidefinite lower bound, retaining rare charge sectors and logical coherences, and feeds it into an explicit conclusive decoder. The [offset optimization](../science/asymptotic_optimum.md) supplies the converse over every admissible filling. Changing the decoupling coefficient into a failure coefficient without this accepted-channel argument would not establish the result. No finite-depth or local-scrambler theorem is claimed here.
+The present task instead requires an accepted linear channel exactly equal to $p\mathrm{id}$. The [all-sector construction](../science/random_construction.md) proves a relative positive-semidefinite lower bound, retaining rare charge sectors and logical coherences, and feeds it into an explicit conclusive decoder. The [offset optimization](../science/asymptotic_optimum.md) supplies the converse over every admissible filling. Changing the decoupling coefficient into a failure coefficient without this accepted-channel argument would not establish the result. No finite-depth or local-scrambler theorem is claimed here.
 
 ## Continuous-symmetry obstruction
 
@@ -35,6 +35,12 @@ This supplies foundational continuous-covariance constraints and approximate-cor
 M. A. Alhejji, N. Lordi, O. Baraskar, A. Shlosberg, and E. Knill, *Constraints on recovering quantum information after erasure*, [arXiv:2607.17319v2](https://arxiv.org/abs/2607.17319v2), revised 7 August 2026.
 
 Exact erasure recovery with input-independent success and no-cloning constraints is an established operational framework. The bound on disjoint successful recovery events used in [Interpretation](../science/interpretation.md#the-role-of-one-half) belongs to that framework. Our model fixes a covariant qubit isometry and asks for its optimal extensive-erasure yield, rather than classifying unrestricted recovery-probability bodies.
+
+## Singlet encoders under independent erasures
+
+[Reference-Free-Erasure-Coding](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding) establishes a reference-free normal approximation at fixed entanglement infidelity. Its [exact-heralded extension](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/main/science/exact-heralded-erasure.md) uses the inherited Gram criterion on rectangular Schur multiplicities, then bounds the sum of rejected sector weights near the binomial cutoff. The logical action is trivial, the logical dimension grows exponentially, and the average runs over independently erased sites. The [eight-qubit comparison](../science/singlet-erasure.md) records the finite-rank obstruction in one sector and a surviving exact branch in the other.
+
+The singlet comparison uses the complex Jacobi law for a projected Haar isometry. For the matrix model and density, see Alan Edelman and Brian D. Sutton, *The Beta-Jacobi Matrix Model, the CS Decomposition, and Generalized Singular Value Problems*, Proposition 1.2. [Paper](https://math.mit.edu/~edelman/homepage/papers/betajacobi.pdf)
 
 ## Related repository models
 

@@ -46,7 +46,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** What does an exact answer with a possible failure mean physically?
 
-**Understanding target.** Distinguish a trace-preserving channel from a trace-nonincreasing accepted operation. Interpret the equality $\mathcal R_E\mathcal N_E=p_E\operatorname{id}$ as an input-independent success probability and an exact conditional output. Include a complementary failure operation and a classical flag.
+**Understanding target.** Distinguish a trace-preserving channel from a trace-nonincreasing accepted operation. Interpret the equality $\mathcal R_E\mathcal N_E=p_E\mathrm{id}$ as an input-independent success probability and an exact conditional output. Include a complementary failure operation and a classical flag.
 
 **Dependencies and story role.** M02, M03. This fixes the operational objective before optimizing it.
 
@@ -168,7 +168,7 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 
 **Central question.** Does a Gram inequality describe a physical instrument or only a formal bound?
 
-**Understanding target.** Connect $I_2\otimes X\preceq T^\dagger T$ to the contraction $D=(I_2\otimes\sqrt X)T^+$. Explain the kernel condition, the exact composite channel, success probability $\operatorname{Tr}X$, and the positive failure effect completing the operation.
+**Understanding target.** Connect $I_2\otimes X\preceq T^\dagger T$ to the contraction $D=(I_2\otimes\sqrt X)T^+$. Explain the kernel condition, the exact composite channel, success probability $\mathrm{Tr}X$, and the positive failure effect completing the operation.
 
 **Dependencies and story role.** M04, M06, M13. This turns necessity into a complete construction, including singular matrices.
 
@@ -187,6 +187,8 @@ The allocation is **12 background/preliminaries milestones** and **18 narrative/
 **Conceptual connection.** Logical off-diagonal overlaps can decide feasibility even when the charge distributions are unchanged. The example is an application of the criterion, not the random-code asymptotic proof.
 
 **Source pointers.** [Worked example](WORKED_EXAMPLE.md); [exact recovery](../science/exact_recovery.md); Watrous §§2.2.2 and 1.1.3.
+
+**Singlet exercise.** Extend the Gram criterion to a logical qutrit. Derive the kernel obstruction in the spin-½ block and the optimal scalar filter in the spin-3/2 block, then interpret the aligned Haar comparison. [Eight-qubit singlet example](../science/singlet-erasure.md)
 
 ### M16 The accepted environmental component
 

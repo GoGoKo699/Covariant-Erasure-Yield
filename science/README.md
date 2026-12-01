@@ -13,3 +13,5 @@ Continuous transversal phase rotations and deterministic exact erasure correctio
 7. [Interpretation](interpretation.md) connects exactness, heralding, loss fraction, and physical resources.
 
 The [related-work account](../references/RELATED_WORK.md) identifies the inherited probabilistic-correction framework, random covariant ensemble, and approximate-decoupling results. The [verification guide](../verification/README.md) supplies runnable finite checks. Those checks support their tested identities and channels; the all-size and asymptotic statements rest on the proofs above.
+
+The [eight-qubit singlet comparison](singlet-erasure.md) applies the Gram criterion to a logical qutrit. The [companion coding theorem](https://github.com/GoGoKo699/Reference-Free-Erasure-Coding/blob/main/science/exact-heralded-erasure.md) groups the Schur blocks by erasure count to establish the Gaussian achievable rate for independent losses.
